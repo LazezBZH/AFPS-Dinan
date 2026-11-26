@@ -3,7 +3,7 @@ const upBlog = document.querySelector(".up-blog");
 document.addEventListener("scroll", revealScroll);
 
 function revealScroll() {
-  if (window.pageYOffset > 600) {
+  if (window.pageYOffset > 220) {
     upBlog.style.display = "initial";
   } else {
     upBlog.style.display = "none";

@@ -45,8 +45,6 @@ const toggleLinks1 = function (entries) {
         link.classList.remove("active");
       });
       link1.classList.add("active");
-      up.style.display = "none";
-      // window.location.href = "/#accueil";
     }
   });
 };
@@ -59,9 +57,6 @@ const toggleLinks2 = function (entries) {
         link.classList.remove("active");
       });
       link2.classList.add("active");
-      up.style.display = "block";
-
-      // window.location.href = "/#agenda";
     }
   });
 };
@@ -74,8 +69,6 @@ const toggleLinks3 = function (entries) {
         link.classList.remove("active");
       });
       link3.classList.add("active");
-      up.style.display = "block";
-      // window.location.href = "/#comprendre";
     }
   });
 };
@@ -88,8 +81,6 @@ const toggleLinks4 = function (entries) {
         link.classList.remove("active");
       });
       link4.classList.add("active");
-      up.style.display = "block";
-      // window.location.href = "/#liens";
     }
   });
 };
@@ -102,8 +93,6 @@ const toggleLinks5 = function (entries) {
         link.classList.remove("active");
       });
       link5.classList.add("active");
-      up.style.display = "block";
-      // window.location.href = "/#contact";
     }
   });
 };
@@ -116,8 +105,6 @@ const toggleLinks6 = function (entries) {
         link.classList.remove("active");
       });
       link6.classList.add("active");
-      up.style.display = "block";
-      // window.location.href = "/#contact";
     }
   });
 };
@@ -143,3 +130,11 @@ if (!query("id")) {
   let target6 = document.querySelector(".heading-6");
   observer6.observe(target6);
 }
+
+document.addEventListener("scroll", (e) => {
+  if (window.pageYOffset > 600) {
+    up.classList.remove("hiden");
+  } else {
+    up.classList.add("hiden");
+  }
+});

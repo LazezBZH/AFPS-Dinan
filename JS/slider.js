@@ -10,17 +10,10 @@ setInterval(function () {
 // texte accueil en bref
 
 let briefLinks = [
-  '<a href="#collecte">Collecte de l&#x2019;UJFP: Urgence guerre à Gaza</a>',
-  '<a href="#collecte">Collecte de l&#x2019;UJFP: Urgence guerre à Gaza</a>',
-  '<a href="#agenda">Rassemblement hebdomadaire vendredi 18h à Dinan (angle rue Thiers / place Duclos)</a>',
-  '<a href="#agenda">Rassemblement hebdomadaire vendredi 18h à Dinan (angle rue Thiers / place Duclos)</a>',
-  `<span class="attention attention2"> Pas de veillées hebdomadaires les vendredis entre le 14 juillet et le 15 août</span>`,
-  `<span class="attention attention2"> Pas de veillées hebdomadaires les vendredis entre le 14 juillet et le 15 août</span>`,
-  '<span class="attention attention1">Juillet et août pas de réunions mensuelles</span>',
-  '<a href="#agenda">Prochaine réunion mensuelle Mercredi 11 septembre 2024, 19h00, la Source</a>',
-  '<a href="#agenda">Prochaine réunion mensuelle Mercredi 11 septembre 2024, 19h00, la Source</a>',
-  '<span class="attention attention1">URGENCE: </span><a href="#cagnotte"> Aidons la famille de Ibrahim</a>',
-  '<span class="attention attention2">URGENCE: </span> <a href="#cagnotte">Aidons la famille de Ibrahim</a>',
+  '<a target="_blank"  href="https://afps-dinan.ovh/assets/documents/hossam071026.pdf" class="attention2"> Lettre d\'Hossam Al-Madhoun 7 oct 2026</a>',
+  '<a target="_blank"  href="https://afps-dinan.ovh/assets/documents/hossam071026.pdf" class="attention2">  Lettre d\'Hossam Al-Madhoun 7 oct 2026</a>',
+  '<a href="#agenda"><span class="attention attention1">Veillées place Duclos tous les vendredis à 18h</span> </a>',
+  '<a href="#agenda"><span class="attention attention1">Veillées place Duclos tous les vendredis à 18h</span> </a>',
 ];
 
 let count2 = 0;
@@ -53,7 +46,7 @@ setInterval(function () {
     {
       fill: "both",
       duration: 1000,
-    }
+    },
   );
   count3++;
   if (count3 > 5) {
@@ -85,7 +78,7 @@ setInterval(function () {
     {
       fill: "both",
       duration: 800,
-    }
+    },
   );
 
   count4++;
@@ -103,23 +96,136 @@ let projecteurSrc = [
   `<img src="./assets/images/projecteur/film3.webp" alt="affiche troisième film"></img>`,
   `<img src="./assets/images/projecteur/film4.webp" alt="affiche quatrième film"></img>`,
 ];
-let imgProj = document.querySelector(" .sliderProjecteur");
+let imgProj = document.querySelectorAll(" .sliderProjecteur");
 let count5 = 0;
+
 setInterval(function () {
-  imgProj.style.opacity = 0;
-  imgProj.innerHTML = projecteurSrc[count5];
-  imgProj.animate(
-    {
-      opacity: [0, 1],
-    },
-    {
-      fill: "both",
-      duration: 1100,
-    }
-  );
+  imgProj.forEach(function (el) {
+    el.style.opacity = 0;
+  });
+  imgProj.forEach(function (el) {
+    el.innerHTML = projecteurSrc[count6];
+  });
+  imgProj.forEach(function (el) {
+    el.animate(
+      {
+        opacity: [0, 1],
+      },
+      {
+        fill: "both",
+        duration: 1100,
+      },
+    );
+  });
 
   count5++;
   if (count5 > 5) {
     count5 = 0;
+  }
+}, 2200);
+
+// projecteur 2025
+let projecteurSrc2025 = [
+  `<img src="./assets/images/projecteur/proj2025/flyer1.webp" alt="flyer coup de projecteur page 1"></img>`,
+  `<img src="./assets/images/projecteur/proj2025/flyer2.webp" alt="flyer coup de projecteur page 2"></img>`,
+  `<img src="./assets/images/projecteur/proj2025/film1.webp" alt="affiche premier film"></img>`,
+  `<img src="./assets/images/projecteur/proj2025/film2.webp" alt="affiche second film"></img>`,
+  `<img src="./assets/images/projecteur/proj2025/film3.webp" alt="affiche troisième film"></img>`,
+  `<img src="./assets/images/projecteur/proj2025/film4.webp" alt="affiche quatrième film"></img>`,
+];
+let imgProj2025 = document.querySelectorAll(".sliderProjecteur2025");
+let count6 = 0;
+setInterval(function () {
+  imgProj2025.forEach(function (el) {
+    el.style.opacity = 0;
+  });
+  imgProj2025.forEach(function (el) {
+    el.innerHTML = projecteurSrc2025[count6];
+  });
+  imgProj2025.forEach(function (el) {
+    el.animate(
+      {
+        opacity: [0, 1],
+      },
+      {
+        fill: "both",
+        duration: 1100,
+      },
+    );
+  });
+
+  count6++;
+  if (count6 > 5) {
+    count6 = 0;
+  }
+}, 2200);
+
+// projecteur 2026
+let projecteurSrc2026 = [
+  `<img src="./assets/images/projecteur/proj2026/1.webp" alt="flyer coup de projecteur page 1"></img>`,
+  `<img src="./assets/images/projecteur/proj2026/2.webp" alt="flyer coup de projecteur page 2"></img>`,
+  `<img src="./assets/images/projecteur/proj2026/3.webp" alt="affiche premier film"></img>`,
+  `<img src="./assets/images/projecteur/proj2026/4.webp" alt="affiche second film"></img>`,
+  `<img src="./assets/images/projecteur/proj2026/5.webp" alt="affiche troisième film"></img>`,
+];
+let imgProj2026 = document.querySelectorAll(".sliderProjecteur2026");
+let count7 = 0;
+setInterval(function () {
+  imgProj2026.forEach(function (el) {
+    el.style.opacity = 0;
+  });
+  imgProj2026.forEach(function (el) {
+    el.innerHTML = projecteurSrc2026[count7];
+  });
+  imgProj2026.forEach(function (el) {
+    el.animate(
+      {
+        opacity: [0, 1],
+      },
+      {
+        fill: "both",
+        duration: 1100,
+      },
+    );
+  });
+
+  count7++;
+  if (count7 > 4) {
+    count7 = 0;
+  }
+}, 2200);
+
+// impro
+let improSrc = [
+  `<img src="./assets/images/impros1.webp" alt="spectacle d'impro"></img>`,
+  `<img src="./assets/images/impros3.webp" alt="spectacle d'impro"></img>`,
+  `<img src="./assets/images/impros4.webp" alt="spectacle d'impro"></img>`,
+  `<img src="./assets/images/impros2.webp" alt="spectacle d'impro"></img>`,
+];
+let imgImpro = document.querySelectorAll(" .sliderImpro");
+let count8 = 0;
+
+setInterval(function () {
+  imgImpro.forEach(function (el) {
+    el.style.opacity = 0;
+  });
+  imgImpro.forEach(function (el) {
+    el.innerHTML = improSrc[count8];
+  });
+  imgImpro.forEach(function (el) {
+    el.animate(
+      {
+        opacity: [0, 1],
+      },
+      {
+        fill: "both",
+        duration: 1100,
+      },
+    );
+  });
+
+  count8++;
+  if (count8 > 3) {
+    count8 = 0;
   }
 }, 2200);

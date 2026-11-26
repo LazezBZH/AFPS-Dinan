@@ -23,7 +23,7 @@ class Article {
                     <h3>${this.title}</h3>
                     <p class="date">${this.artDate}</p> 
                   
-                     <a class="showMore" href="/blog/article.html?article=${this.id}"}>Lire&#xA0;plus</a>
+                     <a class="showMore i18n" data-i18n="plus" href="/blog/article.html?article=${this.id}"}>${plus} </a>
           
                 </div>                  
                 <p class="paras">${parasHtml}</p>
@@ -43,7 +43,7 @@ class Article {
    <div class="blogArticle">
   
                 <div class="article-header_full">
-                    <h3>${this.title} <img class="float" src="/assets/images/livres/01.webp" alt=""></h3>         
+                    <h3>${this.title} <img class="float" src="/assets/images/livres/01.webp" alt="livre de Hossam. Hossam's book"></h3>         
                 </div>
                  
                 <p class="paras_full">${parasHtml}</p>

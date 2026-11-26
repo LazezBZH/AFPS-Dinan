@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: 
+Disallow: /membres/
+Sitemap: https://afps-dinan.ovh/sitemap.xml

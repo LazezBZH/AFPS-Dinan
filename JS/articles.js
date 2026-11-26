@@ -38,7 +38,7 @@ if (closeArticle) {
 
   closeArticle.addEventListener("click", closeThisArticle);
   articlesLinks.forEach((link) =>
-    link.addEventListener("click", closeThisArticle)
+    link.addEventListener("click", closeThisArticle),
   );
 }
 function closeThisArticle() {
